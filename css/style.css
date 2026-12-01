@@ -1101,3 +1101,19 @@ dialog::-webkit-scrollbar {
     translate: none;
   }
 }
+
+/* Tarjetas de Instagram: todas con la misma altura */
+.ig-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #dbdbdb;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.ig-card iframe {
+  width: 100% !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+}

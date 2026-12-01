@@ -136,7 +136,7 @@ async function init() {
     $("igPosts").innerHTML = posts
       .map(
         (u) =>
-          `<blockquote class="instagram-media" data-instgrm-permalink="${u}" data-instgrm-version="14"></blockquote>`,
+          `<div class="ig-card"><blockquote class="instagram-media" data-instgrm-permalink="${u}" data-instgrm-version="14"></blockquote></div>`,
       )
       .join("");
     loadScript("https://www.instagram.com/embed.js");
